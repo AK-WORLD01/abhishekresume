@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abhishek Kumar - Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@500&family=Inter:wght@400;500&display=swap');
+
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #000;
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      display: grid;
+      grid-template-columns: 1fr 350px;
+      gap: 20px;
+    }
+    .left-column {
+      padding-right: 15px;
+    }
+    .right-column {
+      background: #f5f7fa;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 3px solid #000;
+    }
+    .header h1 {
+      margin: 0;
+      font-family: 'Rubik', sans-serif;
+      font-size: 32px;
+      text-transform: uppercase;
+      color: #000;
+    }
+    .header .title {
+      font-size: 16px;
+      color: #008CFF;
+      font-weight: 500;
+    }
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      margin-top: 8px;
+    }
+    .contact-info div {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .contact-info i {
+      color: #008CFF;
+      font-size: 14px;
+    }
+    .photo {
+      width: 110px;
+      height: 110px;
+      background: #008CFF;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #000;
+      font-weight: bold;
+      font-size: 36px;
+      margin-left: auto;
+    }
+    .section-title {
+      font-family: 'Rubik', sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      color: #000;
+      border-bottom: 3px solid #000;
+      padding-bottom: 4px;
+      margin: 20px 0 10px 0;
+    }
+    .summary, .education-item, .project-item, .bullet-list {
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+    .education-item h3, .project-item h3 {
+      margin: 0 0 4px 0;
+      font-size: 15px;
+      color: #000;
+    }
+    .education-item .institution, .project-item .date {
+      font-size: 13px;
+      color: #008CFF;
+    }
+    .bullet-list ul {
+      margin: 8px 0;
+      padding-left: 20px;
+    }
+    .bullet-list li {
+      margin-bottom: 4px;
+      position: relative;
+    }
+    .bullet-list li::before {
+      content: "•";
+      color: #000;
+      font-weight: bold;
+      position: absolute;
+      left: -15px;
+    }
+    .cert-list, .lang-list, .skill-tags {
+      font-size: 13px;
+    }
+    .cert-item, .lang-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .skill-tags span {
+      background: #008CFF;
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+    .strength-item {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 12px;
+      align-items: flex-start;
+    }
+    .strength-item i {
+      color: #008CFF;
+      font-size: 20px;
+    }
+    .strength-item div {
+      flex: 1;
+    }
+    .strength-item h4 {
+      margin: 0 0 2px 0;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .strength-item p {
+      margin: 0;
+      font-size: 12px;
+      color: #444;
+    }
+    .achievement-item {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .achievement-item i {
+      color: #008CFF;
+      font-size: 20px;
+    }
+    .achievement-item h4 {
+      margin: 0 0 2px 0;
+      font-size: 13px;
+    }
+    .achievement-item p {
+      margin: 0;
+      font-size: 12px;
+      color: #444;
+    }
+    .language-bar {
+      display: flex;
+      gap: 4px;
+      margin-top: 4px;
+    }
+    .language-bar .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #e4e4e4;
+    }
+    .language-bar .filled {
+      background: #008CFF;
+    }
+    @media print {
+      body { background: #fff; }
+      .container { box-shadow: none; margin: 0; padding: 0; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Left Column -->
+  <div class="left-column">
+
+    <!-- Header -->
+    <div class="header">
+      <div>
+        <h1>Abhishek Kumar</h1>
+        <div class="title">B.Tech (CSE) Student</div>
+        <div class="contact-info">
+          <div><i class="fas fa-phone"></i> +91 75185 31311</div>
+          <div><i class="fas fa-envelope"></i> 22cse357.abhishekkumar@giet.edu</div>
+          <div><i class="fas fa-map-marker-alt"></i> Barahi Newada, Varanasi (221207)</div>
+        </div>
+      </div>
+      <div class="photo">AK</div>
+    </div>
+
+    <!-- Summary -->
+    <div class="section-title">Summary</div>
+    <div class="summary">
+      B.Tech student specializing in Computer Science and Engineering with hands-on experience in full-stack development and machine learning. Executed impactful projects including a Disease Prediction System and a secure video confession platform. Proven collaborator with strong team performance and leadership skills.
+    </div>
+
+    <!-- Education -->
+    <div class="section-title">Education</div>
+    <div class="education-item">
+      <h3>B.Tech in Computer Science and Engineering</h3>
+      <div class="institution">Gandhi Institute of Engineering and Technology University, Gunupur</div>
+      <div>Aug 2022 – May 2026</div>
+    </div>
+    <div class="education-item">
+      <h3>+2 Science</h3>
+      <div class="institution">Shree Bhagirathi Maharaj Inter College, Nayepur, Varanasi</div>
+      <div>May 2021</div>
+    </div>
+    <div class="education-item">
+      <h3>10th Standard</h3>
+      <div class="institution">Green Valley Public School, Rayagada</div>
+      <div>May 2019</div>
+    </div>
+
+    <!-- Projects -->
+    <div class="section-title">Projects</div>
+    <div class="project-item">
+      <h3>Iris Flower Classification</h3>
+      <div class="date">June 2023</div>
+      <div class="bullet-list">
+        <ul>
+          <li>Classified Iris flower species using sepal/petal measurements, achieving over 95% accuracy</li>
+          <li>Applied multiple ML algorithms (SVM, KNN) with EDA for enhanced feature visualization</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="section-title">Certifications</div>
+    <div class="cert-list">
+      <div class="cert-item"><strong>Node.js Developer</strong> <span>Microsoft Certified</span></div>
+      <div class="cert-item"><strong>Student Ambassador</strong> <span>Microsoft Learn (Frontend)</span></div>
+      <div class="cert-item"><strong>Journey to Cloud</strong> <span>IBM Certified</span></div>
+      <div class="cert-item"><strong>AI Specialist & Data Science</strong> <span>IBM Certified</span></div>
+      <div class="cert-item"><strong>DevOps for Web Development</strong> <span>AWS & GDSC Certified</span></div>
+    </div>
+
+  </div>
+
+  <!-- Right Column -->
+  <div class="right-column">
+
+    <!-- Strengths -->
+    <div class="section-title">Strengths</div>
+    <div class="strength-item">
+      <i class="fas fa-comments"></i>
+      <div>
+        <h4>Communication</h4>
+        <p>Strong communication skills enhanced through team management and event organization</p>
+      </div>
+    </div>
+    <div class="strength-item">
+      <i class="fas fa-star"></i>
+      <div>
+        <h4>Leadership</h4>
+        <p>Demonstrated leadership in managing a 50+ member technical club and leading projects</p>
+      </div>
+    </div>
+    <div class="strength-item">
+      <i class="fas fa-clock"></i>
+      <div>
+        <h4>Time Management</h4>
+        <p>Balanced internships and academics effectively with consistent delivery</p>
+      </div>
+    </div>
+    <div class="strength-item">
+      <i class="fas fa-users"></i>
+      <div>
+        <h4>Teamwork</h4>
+        <p>Collaborated in cross-functional teams to deliver projects on time</p>
+      </div>
+    </div>
+    <div class="strength-item">
+      <i class="fas fa-lightbulb"></i>
+      <div>
+        <h4>Problem Solving</h4>
+        <p>Optimized ML models and solved complex technical challenges in real-world projects</p>
+      </div>
+    </div>
+
+    <!-- Key Achievements -->
+    <div class="section-title">Key Achievements</div>
+    <div class="achievement-item">
+      <i class="fas fa-medkit"></i>
+      <div>
+        <h4>Disease Prediction System</h4>
+        <p>Achieved over 90% precision using advanced ML techniques</p>
+      </div>
+    </div>
+    <div class="achievement-item">
+      <i class="fas fa-bolt"></i>
+      <div>
+        <h4>Event Management (Android & IoT Club)</h4>
+        <p>Organized 10+ workshops & hackathons with 80%+ participation</p>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="section-title">Technical Skills</div>
+    <div class="skill-tags">
+      <span>Node.js</span><span>React</span><span>Python</span><span>MongoDB</span>
+      <span>Express.js</span><span>PostgreSQL</span><span>AWS</span><span>IBM Cloud</span>
+      <span>Scikit-Learn</span><span>Pandas</span><span>NumPy</span><span>OpenCV</span>
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+      <span>JWT</span><span>Encryption</span><span>IoT</span><span>EDA</span>
+    </div>
+
+    <!-- Languages -->
+    <div class="section-title">Languages</div>
+    <div class="lang-list">
+      <div class="lang-item">
+        <div><strong>English</strong></div>
+        <div class="language-bar">
+          <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div>
+        </div>
+      </div>
+      <div class="lang-item">
+        <div><strong>Hindi</strong></div>
+        <div class="language-bar">
+          <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interests -->
+    <div class="section-title">Interests</div>
+    <p style="font-size:13px; margin:8px 0;">Web Development • Machine Learning • Reading • Drawing • Open Source</p>
+
+  </div>
+</div>
+
+</body>
+</html>
